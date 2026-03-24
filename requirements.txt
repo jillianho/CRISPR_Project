@@ -1,0 +1,6 @@
+# CRISPR-Cas9 gRNA Design Tool
+# No external dependencies required - uses Python standard library only
+
+# Optional: for Jupyter notebook support
+notebook>=6.0
+ipython>=7.0
